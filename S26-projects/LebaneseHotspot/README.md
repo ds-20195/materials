@@ -6,12 +6,10 @@ Student microproject for Data and the State (DATA 20195/30195), Spring 2026.
 
 Maps conflict events in Lebanon during the 2024 war, tests for spatial clustering, and looks at distance to government-designated shelters.
 
+![Figure from the notebook](figure.png)
+
 ## Data
 
 - ACLED conflict events for Lebanon
 - Humanitarian Data Exchange administrative boundaries (downloaded by the notebook)
 - Beirut Urban Lab shelter locations and building footprints (downloaded by the notebook)
-
-## Running it
-
-The notebook has no saved figures, so it needs to be run to see the maps.
